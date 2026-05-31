@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(71, 71, 71);
+    color: aliceblue;
+    font-family: "Playfair Display", serif;
+    display: flex;
+justify-content: center;
+align-items: center;
+height: 700px;
+margin: 0;
+}
+
+button {
+    background-color: rgb(26, 223, 213);
+    color: black;
+    font-family: "Playfair Display", serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+main {
+    text-align: center;
+    max-width: 90%;
+}
+
+img{
+    max-width: 70%;
+}
